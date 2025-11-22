@@ -58,7 +58,7 @@ tradelab_fpc/
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/kodebuds/chartink
    ```
 
 2. **Create a virtual environment**
@@ -152,7 +152,6 @@ The application will be available at `http://localhost:5000`
 - **Real-time Results**: Get updated screener results based on current market data
 
 #### Multi Chart Layout
-
 ![Multi Chart Layout](images/Capture2.png)
 
 #### OderFlow
