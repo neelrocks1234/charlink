@@ -282,6 +282,19 @@ For support and questions:
 - Consult with a qualified financial advisor before making investment decisions
 - The developers are not responsible for any trading losses incurred  
 
+## Portfolio Project Notice
+
+**This application is developed as a portfolio project to demonstrate development skills and capabilities for employment purposes.**
+
+This project showcases my abilities in:
+- Full-stack web development (Python backend, JavaScript frontend)
+- Real-time data processing and WebSocket implementation
+- Financial data visualization and chart rendering
+- API development and system architecture
+- Database integration and performance optimization
+
+**Not for Trading:** While this application demonstrates technical concepts related to financial data processing, it is not intended for actual trading or investment decisions. The implementation is for educational and portfolio demonstration purposes only.
+
 ## Acknowledgments
 
 Special thanks to:

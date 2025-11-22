@@ -379,3 +379,16 @@ Trading and financial analysis tools carry inherent risks. Users should thorough
 ---
 
 This documentation provides a comprehensive overview of the data format requirements for Chartink's footprint charts. For implementation details, refer to the source code files mentioned above.
+
+## Portfolio Project Notice
+
+**This application is developed as a portfolio project to demonstrate development skills and capabilities for employment purposes.**
+
+This project showcases my abilities in:
+- Full-stack web development (Python backend, JavaScript frontend)
+- Real-time data processing and WebSocket implementation
+- Financial data visualization and chart rendering
+- API development and system architecture
+- Database integration and performance optimization
+
+**Not for Trading:** While this application demonstrates technical concepts related to financial data processing, it is not intended for actual trading or investment decisions. The implementation is for educational and portfolio demonstration purposes only.
