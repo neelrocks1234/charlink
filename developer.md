@@ -342,7 +342,7 @@ console.log(`Subscribed to live updates for ${symbol} on ${chartId}`);
 ## Future Enhancements
 
 1. **Additional Timeframes**: Support for 30m, 1h, 4h timeframes
-2. **Custom Bucketing**: User-configurable bucket sizes
+2. **Custom Bucketing**: User-configurable bucket sizes -------Press (Ctrl + Alt + S)  implimented 
 3. **Volume Profile**: Integration with volume profile analysis
 4. **Real-time Alerts**: Configurable delta and volume alerts
 5. **Historical Backtesting**: Playback of historical tick data
