@@ -133,11 +133,40 @@ The application will be available at `http://localhost:5000`
 
 ### Main Features
 
+#### Main layout
+
+![Main layout](images/Capture.png)
+
 - **Search Stocks**: Use the search bar to find stocks by symbol or name
 - **View Charts**: Select a stock to view interactive price charts
 - **Technical Analysis**: Apply various technical indicators and drawing tools
 - **Real-time Updates**: Charts update automatically with live market data
 - **Customize Settings**: Adjust chart preferences, timeframes, and display options
+
+#### With Indicator
+
+![Screener Results](images/Capture1.png)
+
+- **Advanced Filtering**: Filter stocks based on technical indicators, price movements, volume patterns
+- **Custom Criteria**: Create and save your own screening formulas
+- **Real-time Results**: Get updated screener results based on current market data
+
+#### Multi Chart Layout
+
+![Multi Chart Layout](images/Capture2.png)
+
+#### OderFlow
+![OderFlow](images/Capture3.png)
+
+#### Volume Profile 
+![Volume Profile ](images/Capture4.png)
+
+#### Depth Of Market
+![Depth Of Market](images/Capture5.png)
+
+### Lightweight version: only includes the base order flow chart so you can build anything on top of it like above
+
+![Lightweight](images/Capture6.png)
 
 ## API Integration
 
@@ -160,6 +189,23 @@ Ensure your Fyers API app has the necessary permissions for:
 2. **Frontend Changes**: Modify templates in `templates/` and JavaScript in `static/js/`
 3. **API Integration**: Extend Fyers integration in `core/fyers/`
 4. **Configuration**: Update `config.py` for new environment variables
+
+### Developer Documentation
+
+For detailed technical documentation on data formats, footprint chart implementation, and backend processing requirements, please refer to:
+
+**[📖 Developer Documentation](developer.md)**
+
+The developer documentation includes:
+- Detailed data format specifications for footprint charts
+- Backend processing pipeline documentation
+- API endpoint specifications
+- WebSocket message formats
+- Configuration parameters and bucket size calculations
+- Performance optimization guidelines
+- Debugging and troubleshooting information
+
+**⚠️ Important**: The developer documentation contains educational content and implementation examples. Always refer to the disclaimer section for usage guidelines.
 
 ### Logging
 
@@ -248,5 +294,7 @@ Special thanks to:
 
 Made with ❤️ by **>Kodebuds Research and Development**
 
-Happy Chartink!
+Email :  kodebuds@gmail.com | Join Discord :  https://discord.gg/yZ67gDD2
+
+Happy ------>koding!
 
